@@ -1,4 +1,40 @@
 :root{
     --cor-principal: #2f86d6;
+    --cor-secundaria-contraste: #ffca3a;
+    --cor-secundaria: #ffa500;
+}
+* {
+    margin: 0;
+padding: 0;
+}
+
+.secao-banner{
+    background-color: var(--cor-principal);
+    padding: 100px 0px;
+}
+
+body{
+    background-color: var(--cor-secundaria-contraste);
+}
+
+.container-banner {
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container-texto{
+    color: #fff;
+    padding: 10px 20px;
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container-banner-imagem{
     
 }
